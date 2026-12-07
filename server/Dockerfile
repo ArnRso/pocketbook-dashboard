@@ -3,7 +3,7 @@
 # =============================================================================
 # Image de base : FrankenPHP (Caddy + PHP embarqué) + libcurl-impersonate pour Waze
 # =============================================================================
-FROM dunglas/frankenphp:1-php8.5@sha256:b8e0919047838ea32771ef573d74df9a9128de1e908a999366e26c11bc6e7ba4 AS base
+FROM dunglas/frankenphp:1-php8.5@sha256:5d79780df5aabf790f6812481b2515a209a5a9a16d6a9515b7e727f3a1dc30f7 AS base
 
 ARG TARGETARCH
 # Waze n'accepte que l'empreinte TLS d'un Chrome récent : penser à monter ces versions
